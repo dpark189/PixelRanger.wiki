@@ -10,7 +10,7 @@
 2. Game start menu
 3. Game pause and reset options.
 
-![](https://wireframe.cc/V8LrS9)
+![wireframe](https://wireframe.cc/V8LrS9)
 
 ## Architecture and Technologies 
 *  JavaScript for game logic 
